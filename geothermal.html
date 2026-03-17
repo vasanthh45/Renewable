@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geothermal Energy | NexEnergy</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="subpage geo-page">
+    <div class="background-effects">
+        <div class="glow-orb orb-1" style="background: radial-gradient(circle, var(--accent-geo), transparent 70%);"></div>
+        <div class="noise-overlay"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 0.5rem;">
+                <i class="fa-solid fa-leaf text-gradient"></i>
+                <span>NexEnergy</span>
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="solar.html">Solar</a></li>
+            <li><a href="wind.html">Wind</a></li>
+            <li><a href="hydro.html">Hydro</a></li>
+            <li><a href="geothermal.html" class="active">Geothermal</a></li>
+            <li><a href="#" class="btn-primary">Get Involved</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero-subpage">
+            <div class="hero-content">
+                <div class="badge" style="color: var(--accent-geo); border-color: rgba(255, 51, 102, 0.2); background: rgba(255, 51, 102, 0.1);">Inner Earth Hearth</div>
+                <h1 class="title">Geothermal <span style="color: var(--accent-geo);">Heat</span></h1>
+                <p class="subtitle">Extracting the thermal energy stored within the Earth. Geothermal stations provide continuous baseload power, independent of weather conditions or time of day.</p>
+            </div>
+            <div class="hero-visual">
+                <div class="core-heat-visual">
+                    <div class="layer l1"></div>
+                    <div class="layer l2"></div>
+                    <div class="layer l3"></div>
+                    <div class="steam-pipes">
+                        <div class="steam s1"></div>
+                        <div class="steam s2"></div>
+                        <div class="steam s3"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-detail">
+            <div class="detail-grid">
+                <div class="detail-card">
+                    <i class="fa-solid fa-temperature-arrow-up"></i>
+                    <h3>Binary Cycle</h3>
+                    <p>Advanced plants use low-temperature water to boil a secondary fluid, making geothermal viable in more regions than ever.</p>
+                </div>
+                <div class="detail-card">
+                    <i class="fa-solid fa-infinity"></i>
+                    <h3>Base Load</h3>
+                    <p>Unlike solar or wind, geothermal is "always on," providing a critical foundation for a 100% renewable grid.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <style>
+        .hero-subpage {
+            display: flex;
+            align-items: center;
+            padding: 15vh 10% 5vh;
+            gap: 4rem;
+        }
+        .core-heat-visual {
+            position: relative;
+            width: 300px;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+        }
+        .layer {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            background: linear-gradient(to top, #ff3366, transparent);
+            border-radius: 50% 50% 0 0;
+        }
+        .l1 { height: 100px; opacity: 0.8; z-index: 3; }
+        .l2 { height: 180px; width: 80%; opacity: 0.4; z-index: 2; margin-bottom: -20px; }
+        .l3 { height: 250px; width: 60%; opacity: 0.2; z-index: 1; margin-bottom: -40px; }
+
+        .steam-pipes {
+            position: absolute;
+            top: 0;
+            display: flex;
+            gap: 40px;
+            align-items: flex-end;
+            height: 100%;
+        }
+        .steam {
+            width: 8px;
+            height: 0;
+            background: rgba(255, 255, 255, 0.4);
+            border-radius: 4px;
+            animation: riseSteam 3s infinite linear;
+        }
+        .s2 { animation-delay: 1s; }
+        .s3 { animation-delay: 2s; }
+
+        @keyframes riseSteam {
+            0% { height: 0; opacity: 1; transform: translateY(0); }
+            100% { height: 200px; opacity: 0; transform: translateY(-50px); }
+        }
+
+        .detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            padding: 5rem 10%;
+        }
+        .detail-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+        }
+        .detail-card i {
+            font-size: 3rem;
+            color: var(--accent-geo);
+            margin-bottom: 1.5rem;
+        }
+        .active { color: var(--accent-cyan) !important; font-weight: 600; }
+    </style>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wind Energy | NexEnergy</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="subpage wind-page">
+    <div class="background-effects">
+        <div class="glow-orb orb-1" style="background: radial-gradient(circle, var(--accent-wind), transparent 70%);"></div>
+        <div class="noise-overlay"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 0.5rem;">
+                <i class="fa-solid fa-leaf text-gradient"></i>
+                <span>NexEnergy</span>
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="solar.html">Solar</a></li>
+            <li><a href="wind.html" class="active">Wind</a></li>
+            <li><a href="hydro.html">Hydro</a></li>
+            <li><a href="geothermal.html">Geothermal</a></li>
+            <li><a href="#" class="btn-primary">Get Involved</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero-subpage">
+            <div class="hero-content">
+                <div class="badge" style="color: var(--accent-wind); border-color: rgba(182, 250, 255, 0.2); background: rgba(182, 250, 255, 0.1);">Kinetic Mastery</div>
+                <h1 class="title">Wind <span style="color: var(--accent-wind);">Turbines</span></h1>
+                <p class="subtitle">Capturing the invisible power of atmospheric air flow. From towering onshore farms to massive offshore installations, wind energy is a cornerstone of global decarbonization.</p>
+            </div>
+            <div class="hero-visual">
+                <div class="turbine-visual">
+                    <div class="pole"></div>
+                    <div class="blades">
+                        <div class="blade b1"></div>
+                        <div class="blade b2"></div>
+                        <div class="blade b3"></div>
+                    </div>
+                    <div class="hub"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-detail">
+            <div class="detail-grid">
+                <div class="detail-card">
+                    <i class="fa-solid fa-anchor"></i>
+                    <h3>Offshore Potential</h3>
+                    <p>Ocean winds are stronger and more consistent, allowing for massive turbines that can power thousands of homes each.</p>
+                </div>
+                <div class="detail-card">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <h3>Smart Grids</h3>
+                    <p>AI-driven forecasting predicts wind patterns to balance the grid and maximize energy utilization.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <style>
+        .hero-subpage {
+            display: flex;
+            align-items: center;
+            padding: 15vh 10% 5vh;
+            gap: 4rem;
+        }
+        .turbine-visual {
+            position: relative;
+            width: 200px;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .pole {
+            width: 12px;
+            height: 250px;
+            background: linear-gradient(to right, #333, #666, #333);
+            position: absolute;
+            bottom: 0;
+            border-radius: 6px 6px 0 0;
+        }
+        .hub {
+            width: 30px;
+            height: 30px;
+            background: #fff;
+            border-radius: 50%;
+            position: absolute;
+            top: 135px;
+            z-index: 10;
+            box-shadow: 0 0 20px var(--accent-wind);
+        }
+        .blades {
+            position: absolute;
+            top: 150px;
+            width: 0;
+            height: 0;
+            animation: rotateTurbine 4s linear infinite;
+        }
+        @keyframes rotateTurbine {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .blade {
+            position: absolute;
+            width: 15px;
+            height: 140px;
+            background: linear-gradient(to bottom, #fff, transparent);
+            left: -7.5px;
+            transform-origin: top center;
+            border-radius: 0 0 10px 10px;
+        }
+        .b1 { transform: rotate(0deg); }
+        .b2 { transform: rotate(120deg); }
+        .b3 { transform: rotate(240deg); }
+
+        .detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            padding: 5rem 10%;
+        }
+        .detail-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+        }
+        .detail-card i {
+            font-size: 3rem;
+            color: var(--accent-wind);
+            margin-bottom: 1.5rem;
+        }
+        .active { color: var(--accent-cyan) !important; font-weight: 600; }
+    </style>
+
+    <script src="script.js"></script>
+</body>
+</html>
